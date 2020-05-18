@@ -2,4 +2,4 @@
 
 ***
 
-2. Add second note here
+2. When importing external libraries with callbacks (like google charts), make sure to use a promise to assure it has been loaded before its usage. Otherwise, we'd have a race condition and errors. To set an example, refer to functions "ensureGoogleChartsIsSet" and "chart" in visualize.js.
