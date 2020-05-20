@@ -6,4 +6,4 @@
 
 ***
 
-3. For 3rd level chaining, Classes are used with static functions.
+3. For +3rd level chaining, Classes are used with static functions.
